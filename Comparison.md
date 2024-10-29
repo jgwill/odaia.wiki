@@ -1,0 +1,1 @@
+While problem-solving is essential, creative orientation empowers you to become the driving force in shaping your life, actively pursuing your aspirations rather than simply reacting to external events.
